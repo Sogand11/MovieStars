@@ -1,12 +1,11 @@
-
 {
   "news": [
     {
-      "id": "news-002",
-      "title": "به‌زودی؛ تماشای فیلم‌ها و سریال‌های خارجی",
-      "message": "خبر خوب برای همراهان MovieStars! به‌زودی امکان تماشای مجموعه‌ای از فیلم‌ها و سریال‌های خارجی هم به برنامه اضافه می‌شود. تلاش می‌کنیم تجربه‌ای ساده‌تر و متنوع‌تر برای انتخاب و تماشای آثار موردعلاقه‌تان فراهم کنیم. جزئیات و زمان فعال‌شدن این قابلیت را در خبرهای بعدی اعلام می‌کنیم.",
+      "id": "news-001",
+      "title": "اطلاعیه جدید",
+      "message": "روی عکس بزنید تا سریال پخش شود.",
       "image": "https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg",
-      "seriesUrl": ""
+      "seriesUrl": "https://dlcenter.top/دانلود-سریال-uzak-sehir/"
     }
   ]
 }
