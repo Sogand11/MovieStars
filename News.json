@@ -1,11 +1,12 @@
 {
   "news": [
     {
-      "id": "news-001",
-      "title": "اطلاعیه جدید",
-      "message": "روی عکس بزنید تا سریال پخش شود.",
+      "id": "news-003",
+      "title": "به‌زودی؛ آغاز پخش فیلم و سریال‌های خارجی در MovieStars",
+      "message": "خبر خوب برای همراهان MovieStars! به‌زودی آرشیوی از فیلم‌ها و سریال‌های خارجی هم به برنامه اضافه می‌شود تا انتخاب‌های بیشتری برای تماشا داشته باشید.",
+      "more": "در حال آماده‌سازی این بخش هستیم تا مجموعه‌ای از آثار منتخب و تازه را در دسترس شما قرار دهیم. برای پیگیری اخبار و معرفی آثار جدید، می‌توانید منابع زیر را نیز ببینید:\nhttps://serialblog1.top/\nhttps://9moviz13.fun/",
       "image": "https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg",
-      "seriesUrl": "https://dlcenter.top/دانلود-سریال-uzak-sehir/"
+      "seriesUrl": ""
     }
   ]
 }
