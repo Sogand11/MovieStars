@@ -1,1 +1,11 @@
-
+{
+  "news": [
+    {
+      "id": "news-001",
+      "title": "اضافه شدن فیلم و سریال خارجی",
+      "message": "با سلام و درود به شما دوست‌داران فیلم و سریال. به‌زودی با استفاده از نرم‌افزار مووی‌باز می‌توانید علاوه بر فیلم‌ها و سریال‌های فعلی، فیلم‌ها و سریال‌های خارجی را نیز تماشا کنید.",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg",
+      "seriesUrl": ""
+    }
+  ]
+}
