@@ -6,3 +6,10 @@ https://serialblog1.top/
 https://9moviz13.fun/
 عکس: https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg
 لینک:
+شناسه: news-004
+عنوان: تست اخبار
+متن: تست متن
+ادامه مطلب: تست ادامه مطلب
+https://github.com/
+عکس: https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg
+لینک:
