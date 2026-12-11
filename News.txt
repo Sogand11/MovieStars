@@ -1,15 +1,6 @@
-شناسه: news-003
+شناسه: news-001
 عنوان: به‌زودی؛ آغاز پخش فیلم و سریال‌های خارجی در MovieStars
 متن: خبر خوب برای همراهان MovieStars! به‌زودی آرشیوی از فیلم‌ها و سریال‌های خارجی هم به برنامه اضافه می‌شود تا انتخاب‌های بیشتری برای تماشا داشته باشید.
-ادامه مطلب: در حال آماده‌سازی این بخش هستیم تا مجموعه‌ای از آثار منتخب و تازه را در دسترس شما قرار دهیم. برای پیگیری اخبار و معرفی آثار جدید، می‌توانید منابع زیر را نیز ببینید:
-https://serialblog1.top/
-https://9moviz13.fun/
-عکس: https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg
-لینک:
-شناسه: news-004
-عنوان: تست اخبار
-متن: تست متن
-ادامه مطلب: تست ادامه مطلب
-https://github.com/
+ادامه مطلب: در حال آماده‌سازی این بخش هستیم تا مجموعه‌ای از آثار منتخب و تازه را در دسترس شما قرار دهیم.
 عکس: https://static.vecteezy.com/system/resources/thumbnails/021/282/103/small_2x/coming-soon-banner-icon-in-flat-style-promotion-label-illustration-on-isolated-background-open-poster-sign-business-concept-vector.jpg
 لینک:
